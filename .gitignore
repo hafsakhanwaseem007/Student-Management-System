@@ -1,0 +1,18 @@
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Build files
+**/dist/
+
+# Laravel generated files
+**/storage/*.key
+
+# Accidental nested React project
+React-frontend/student-frontend/student-frontend/
